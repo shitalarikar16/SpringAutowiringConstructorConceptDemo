@@ -4,7 +4,7 @@ package com.test;
 public class BookingService {
 
 	public Booking booking; // target class variable
-
+//constructor
 	public BookingService() {
 		System.out.println("Default constructor");
 	}
