@@ -6,7 +6,7 @@ public class BookingService {
 	public Booking booking; // target class variable
 
 	public BookingService() {
-		System.out.println("Default constructor is added");
+		System.out.println("Default constructor");
 	}
 
 	public BookingService(Booking booking) {
