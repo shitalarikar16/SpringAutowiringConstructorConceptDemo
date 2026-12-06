@@ -1,0 +1,17 @@
+# Maven build folder
+target/
+
+# Java compiled files
+*.class
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log

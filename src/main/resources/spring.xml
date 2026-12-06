@@ -1,0 +1,6 @@
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+<bean id="p" class="com.test.Platinum"/>
+<bean id="s" class="com.test.Silver" primary="true"/>
+<bean id="g" class="com.test.Gold"/>
+<bean id="b" class="com.test.BookingService" autowire="constructor"> </bean>
+</beans>
